@@ -26,9 +26,9 @@ For currency conversion, tap "EUR to USD" in the quick actions. The rate gets ca
 
 **Screenshots:**
 
-<img src="Screenshot_1768255117.png" width="250" /> <img src="Screenshot_1768255143.png" width="250" /> <img src="Screenshot_1768255145.png" width="250" />
+ <img src="Screenshot_1768255163.png" width="250" /><img src="Screenshot_1768255117.png" width="250" /> <img src="Screenshot_1768255143.png" width="250" /> <img src="Screenshot_1768255145.png" width="250" />
 
-<img src="Screenshot_1768255154.png" width="250" /> <img src="Screenshot_1768255163.png" width="250" />
+<img src="Screenshot_1768255154.png" width="250" />
 
 ## E. Technical Stuff
 
